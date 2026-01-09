@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A. Rizwana Parveen Portfolio</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header / Hero */
+    header {
+      background: linear-gradient(to right, #1a73e8, #9b59b6);
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+      position: relative;
+    }
+
+    header img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+      margin-bottom: 20px;
+      transition: transform 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+    }
+
+    header .social a {
+      margin: 0 10px;
+      color: #fff;
+      font-size: 1.5rem;
+      transition: color 0.3s;
+    }
+
+    header .social a:hover {
+      color: #ffd700;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      border-radius: 15px;
+      color: #333;
+      box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      border-bottom: 3px solid;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    /* About Me */
+    .about {
+      background: #d4efdf; /* soft green */
+      border-color: #27ae60;
+    }
+
+    .about p {
+      padding: 15px;
+    }
+
+    /* Skills */
+    .skills {
+      background: #f9e79f; /* light yellow */
+      border-color: #f1c40f;
+    }
+
+    .skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skills li {
+      background: #f1c40f;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 25px;
+      font-weight: 500;
+      transition: transform 0.2s;
+    }
+
+    .skills li:hover {
+      transform: scale(1.05);
+    }
+
+    /* Projects */
+    .projects {
+      background: #fadbd8; /* soft pink */
+      border-color: #e74c3c;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0px 6px 18px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+    }
+
+    .project-card h3 {
+      font-size: 1.3rem;
+      color: #e74c3c;
+      margin-bottom: 10px;
+    }
+
+    .project-card p {
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    /* Education / Experience */
+    .timeline {
+      background: #d1f2eb; /* light teal */
+      border-color: #16a085;
+    }
+
+    .timeline ul {
+      list-style: none;
+    }
+
+    .timeline li {
+      background: #fff;
+      padding: 15px 20px;
+      margin-bottom: 15px;
+      border-left: 4px solid #16a085;
+      border-radius: 8px;
+      box-shadow: 0px 3px 12px rgba(0,0,0,0.08);
+    }
+
+    /* Contact */
+    .contact {
+      background: #e8daef; /* light lavender */
+      border-color: #8e44ad;
+      text-align: center;
+    }
+
+    .contact p, .contact a {
+      display: inline-block;
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 10px;
+      background: #fff;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      color: #333;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1a73e8;
+      color: #fff;
+      margin-top: 40px;
+    }
+
+    @media(max-width:600px){
+      header img {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Hero -->
+  <header>
+    <img src="profile.jpg" alt="A. Rizwana Parveen">
+    <h1>A. Rizwana Parveen</h1>
+    <p>MERN Stack Developer</p>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/rizwana-parveen-772548395" target="_blank"><i class="fab fa-linkedin"></i></a>
+      <a href="https://github.com/rizwanarizwana2001" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="mailto:rizwanalisha2021@gmail.com"><i class="fas fa-envelope"></i></a>
+    </div>
+  </header>
+
+  <!-- About Me -->
+  <section class="about">
+    <h2>About Me</h2>
+    <p>Detail-oriented and motivated graduate transitioning into the IT industry as a MERN Stack Developer. Seeking a full-time opportunity where I can apply my problem-solving skills, logical thinking, and hands-on technical knowledge to develop scalable web applications and grow as a software professional.</p>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML5</li>
+      <li>CSS3</li>
+      <li>JavaScript</li>
+      <li>React.js</li>
+      <li>Node.js</li>
+      <li>Express.js</li>
+      <li>MongoDB</li>
+      <li>Git & GitHub</li>
+      <li>Postman</li>
+      <li>Responsive Design</li>
+    </ul>
+  </section>
+
+  <!-- Projects -->
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>HTML & CSS UI Projects</h3>
+        <p>Collection of responsive UI projects demonstrating HTML & CSS skills.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/HTML-AND-CSS" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>React Login Form</h3>
+        <p>A React login form page handling user input and integration with fetch API.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/REACT-LOGIN-FORM-FETCH-PAGE" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>React UI Components</h3>
+        <p>Collection of reusable React components demonstrating front-end development.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/REACT" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>JavaScript Interactive Project</h3>
+        <p>Interactive web project demonstrating DOM manipulation and dynamic UI behavior.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/JS-last-project" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>CSS Design Showcase</h3>
+        <p>Responsive web pages demonstrating advanced CSS properties like Flexbox and Grid.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/CSS-last-project" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>E-Commerce Website</h3>
+        <p>Static frontend prototype for an e-commerce site with product listings and layout design.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/E-COMMERCE-HTML" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>Perfume Store Website</h3>
+        <p>Static multi-section landing page showcasing products and responsive UI.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/perfume_website" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>CV Repository</h3>
+        <p>Professional CV repository structured with markdown and HTML demonstrating resume content in code format.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/CV" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>PRISM UI Collection</h3>
+        <p>Interactive frontend platform showcasing multiple UI components and responsive design.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/PRISM" target="_blank">Link</a></p>
+      </div>
+      <div class="project-card">
+        <h3>HTML Layout Project</h3>
+        <p>HTML pages collection demonstrating forms, gallery tables, cards, and layouts using semantic markup.</p>
+        <p>GitHub: <a href="https://github.com/rizwanarizwana2001/html1" target="_blank">Link</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="timeline education">
+    <h2>Education</h2>
+    <ul>
+      <li>B.Sc., Madurai Kamaraj University – Grade A+ (71.1%)</li>
+    </ul>
+  </section>
+
+  <!-- Experience -->
+  <section class="timeline experience">
+    <h2>Experience</h2>
+    <ul>
+      <li>Intern – SCOPE TECH SOFTWARE SOLUTIONS (Nov 2025 – Jan 2026)</li>
+    </ul>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:rizwanalisha2021@gmail.com">rizwanalisha2021@gmail.com</a></p>
+    <p>Phone: 7845511162</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/rizwana-parveen-772548395" target="_blank">Link</a></p>
+    <p>GitHub: <a href="https://github.com/rizwanarizwana2001" target="_blank">Link</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2026 A. Rizwana Parveen. All rights reserved.
+  </footer>
+
+</body>
+</html>
